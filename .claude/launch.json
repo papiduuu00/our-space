@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "our-space-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "our-space", "run", "dev"],
+      "port": 3000
+    }
+  ]
+}
