@@ -6,6 +6,12 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["--prefix", "our-space", "run", "dev"],
       "port": 3000
+    },
+    {
+      "name": "our-space2-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "our-space2", "run", "dev"],
+      "port": 3000
     }
   ]
 }
